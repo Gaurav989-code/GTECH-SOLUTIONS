@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+@import "tailwindcss";
+
+/* ================================
+   ROOT
+================================ */
+
+:root {
+  font-family: "Inter", sans-serif;
+
+  background: #070807;
+  color: white;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ================================
+   HTML
+================================ */
+
+html {
+  background: #070807;
+  scroll-behavior: auto;
+}
+
+/* ================================
+   BODY
+================================ */
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #070807;
+  color: white;
+}
+
+/* ================================
+   BOX SIZING
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+/* ================================
+   SELECTION
+================================ */
+
+::selection {
+  background: #c7ff00;
+  color: #000;
+}
+
+/* ================================
+   SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 255, 0, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 255, 0, 0.6);
+}
+
+/* ================================
+   LINKS
+================================ */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+
+button {
+  font-family: inherit;
+}
+
+/* ================================
+   IMAGES
+================================ */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ================================
+   LENIS
+================================ */
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}

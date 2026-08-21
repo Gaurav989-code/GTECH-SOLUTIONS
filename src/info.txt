@@ -1,0 +1,4 @@
+const WHATSAPP_NUMBER = "7498374414";
+const PHONE_NUMBER = "7498374414";
+const EMAIL = "gauravwebcode@gmail.com";
+const INSTAGRAM = "https://instagram.com/gaurav_t_e_k_u_d_e";
