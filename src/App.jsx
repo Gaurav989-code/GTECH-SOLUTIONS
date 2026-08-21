@@ -1334,7 +1334,7 @@ I found GTech Solutions through the website.
                 className="flex items-center gap-2 text-sm font-bold text-lime-300"
               >
                 <FiPhone />
-                +91 96898 39561
+                +91 74983 74414
               </a>
             </motion.div>
           </motion.div>
@@ -1481,7 +1481,7 @@ I found GTech Solutions through the website.
                 className="flex items-center justify-center gap-2 rounded-full border border-black/20 px-7 py-4 font-bold transition hover:bg-black/5"
               >
                 <FiPhone />
-                Call +91 96898 39561
+                Call +91 74983 74414
               </a>
             </div>
           </div>
