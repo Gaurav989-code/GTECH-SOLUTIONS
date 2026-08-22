@@ -12,6 +12,7 @@ import {
   FiChevronDown,
   FiCode,
   FiCloud,
+  FiDatabase,
   FiGlobe,
   FiMail,
   FiMenu,
@@ -21,9 +22,33 @@ import {
   FiX,
 } from "react-icons/fi";
 
-import { FaInstagram, FaWhatsapp, FaReact, FaNodeJs } from "react-icons/fa";
-import { SiMongodb, SiJavascript, SiExpress } from "react-icons/si";
-
+import {
+  FaInstagram,
+  FaWhatsapp,
+  FaReact,
+  FaNodeJs,
+  FaCss3,
+  FaJava,
+} from "react-icons/fa";
+import {
+  SiMongodb,
+  SiJavascript,
+  SiExpress,
+  SiThreedotjs,
+  SiFramer,
+  SiGsap,
+  SiNextdotjs,
+  SiBootstrap,
+  SiSass,
+  SiTailwindcss,
+  SiFirebase,
+  SiMysql,
+  SiPostgresql,
+  SiC,
+  SiCplusplus,
+  SiPython,
+  SiFigma,
+} from "react-icons/si";
 /* =====================================================
    GTECH SOLUTIONS
    ===================================================== */
@@ -957,8 +982,8 @@ I found GTech Solutions through the website.
       </section>
 
       {/* =================================================
-          TECHNOLOGY
-      ================================================= */}
+    TECHNOLOGY / SKILLS
+================================================= */}
 
       <section className="border-y border-white/6 px-5 py-24 sm:px-6 lg:px-10">
         <div className="mx-auto max-w-7xl">
@@ -969,53 +994,263 @@ I found GTech Solutions through the website.
               once: true,
             }}
             variants={stagger}
-            className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between"
           >
             <motion.div variants={fadeUp}>
               <p className="text-sm font-bold uppercase tracking-[0.3em] text-lime-300">
-                Technology
+                Skills & Technology
               </p>
 
-              <h2 className="mt-3 text-3xl font-black">
-                Modern tools. Powerful results.
+              <h2 className="mt-3 text-3xl font-black sm:text-4xl">
+                Modern technology.
+                <br />
+                <span className="text-white/25">
+                  Powerful digital solutions.
+                </span>
               </h2>
+
+              <p className="mt-5 max-w-2xl leading-7 text-white/40">
+                Technologies and tools I use to design, develop and deliver
+                modern websites, applications, software and digital products.
+              </p>
             </motion.div>
 
-            <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
-              {[
-                {
-                  icon: FaReact,
-                  name: "React",
-                },
-                {
-                  icon: SiJavascript,
-                  name: "JavaScript",
-                },
-                {
-                  icon: FaNodeJs,
-                  name: "Node.js",
-                },
-                {
-                  icon: SiExpress,
-                  name: "Express",
-                },
-                {
-                  icon: SiMongodb,
-                  name: "MongoDB",
-                },
-              ].map((technology) => {
-                const Icon = technology.icon;
+            {/* FRONTEND & ANIMATION */}
 
-                return (
-                  <div
-                    key={technology.name}
-                    className="flex items-center gap-2 rounded-full border border-white/10 bg-white/2.5 px-4 py-2.5 text-sm text-white/60 transition hover:border-lime-300/30 hover:text-white"
-                  >
-                    <Icon className="text-lg text-lime-300" />
-                    {technology.name}
-                  </div>
-                );
-              })}
+            <motion.div variants={fadeUp} className="mt-12">
+              <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-white/30">
+                Frontend & Animation
+              </p>
+
+              <div className="flex flex-wrap gap-3">
+                {[
+                  {
+                    icon: FaReact,
+                    name: "React",
+                  },
+                  {
+                    icon: SiJavascript,
+                    name: "JavaScript",
+                  },
+
+                  {
+                    icon: FiCode,
+                    name: "Three.js",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Framer Motion",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "GSAP",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Next.js",
+                  },
+
+                  {
+                    icon: FiCode,
+                    name: "UI/UX",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Figma",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Antigravity",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Stitch",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "ChatGPT",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Claude",
+                  },
+
+                  {
+                    icon: FiCode,
+                    name: "Emergent",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Whisper",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Flow",
+                  },
+                ].map((technology) => {
+                  const Icon = technology.icon;
+
+                  return (
+                    <div
+                      key={technology.name}
+                      className="flex items-center gap-2 rounded-full border border-white/10 bg-white/2.5 px-4 py-2.5 text-sm text-white/60 transition hover:border-lime-300/30 hover:bg-lime-300/5 hover:text-white"
+                    >
+                      <Icon className="text-lg text-lime-300" />
+                      {technology.name}
+                    </div>
+                  );
+                })}
+              </div>
+            </motion.div>
+
+            {/* CSS & UI */}
+
+            <motion.div variants={fadeUp} className="mt-10">
+              <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-white/30">
+                CSS & UI
+              </p>
+
+              <div className="flex flex-wrap gap-3">
+                {[
+                  {
+                    icon: SiBootstrap,
+                    name: "Bootstrap",
+                  },
+                  {
+                    icon: FaCss3,
+                    name: "CSS3",
+                  },
+                  {
+                    icon: SiSass,
+                    name: "SCSS / SASS",
+                  },
+                  {
+                    icon: SiTailwindcss,
+                    name: "Tailwind CSS",
+                  },
+                  {
+                    icon: SiFigma,
+                    name: "UI/UX & Figma",
+                  },
+                ].map((technology) => {
+                  const Icon = technology.icon;
+
+                  return (
+                    <div
+                      key={technology.name}
+                      className="flex items-center gap-2 rounded-full border border-white/10 bg-white/2.5 px-4 py-2.5 text-sm text-white/60 transition hover:border-lime-300/30 hover:bg-lime-300/5 hover:text-white"
+                    >
+                      <Icon className="text-lg text-lime-300" />
+                      {technology.name}
+                    </div>
+                  );
+                })}
+              </div>
+            </motion.div>
+
+            {/* BACKEND & DATABASE */}
+
+            <motion.div variants={fadeUp} className="mt-10">
+              <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-white/30">
+                Backend & Database
+              </p>
+
+              <div className="flex flex-wrap gap-3">
+                {[
+                  {
+                    icon: FaNodeJs,
+                    name: "Node.js",
+                  },
+                  {
+                    icon: SiExpress,
+                    name: "Express.js",
+                  },
+                  {
+                    icon: SiMongodb,
+                    name: "MongoDB",
+                  },
+                  {
+                    icon: SiMysql,
+                    name: "MySQL",
+                  },
+                  {
+                    icon: SiPostgresql,
+                    name: "PostgreSQL",
+                  },
+                  {
+                    icon: SiFirebase,
+                    name: "Firebase",
+                  },
+                  {
+                    icon: SiPostgresql,
+                    name: "Neon DB",
+                  },
+                ].map((technology) => {
+                  const Icon = technology.icon;
+
+                  return (
+                    <div
+                      key={technology.name}
+                      className="flex items-center gap-2 rounded-full border border-white/10 bg-white/2.5 px-4 py-2.5 text-sm text-white/60 transition hover:border-lime-300/30 hover:bg-lime-300/5 hover:text-white"
+                    >
+                      <Icon className="text-lg text-lime-300" />
+                      {technology.name}
+                    </div>
+                  );
+                })}
+              </div>
+            </motion.div>
+
+            {/* PROGRAMMING LANGUAGES */}
+
+            <motion.div variants={fadeUp} className="mt-10">
+              <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-white/30">
+                Programming & Computer Science
+              </p>
+
+              <div className="flex flex-wrap gap-3">
+                {[
+                  {
+                    icon: SiC,
+                    name: "C",
+                  },
+                  {
+                    icon: SiCplusplus,
+                    name: "C++",
+                  },
+                  {
+                    icon: FaJava,
+                    name: "Java",
+                  },
+                  {
+                    icon: SiPython,
+                    name: "Python",
+                  },
+                  {
+                    icon: FiSettings,
+                    name: "Eclipse IDE",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Spring Boot",
+                  },
+                  {
+                    icon: FiCode,
+                    name: "Data Structures & Algorithms",
+                  },
+                ].map((technology) => {
+                  const Icon = technology.icon;
+
+                  return (
+                    <div
+                      key={technology.name}
+                      className="flex items-center gap-2 rounded-full border border-white/10 bg-white/2.5 px-4 py-2.5 text-sm text-white/60 transition hover:border-lime-300/30 hover:bg-lime-300/5 hover:text-white"
+                    >
+                      <Icon className="text-lg text-lime-300" />
+                      {technology.name}
+                    </div>
+                  );
+                })}
+              </div>
             </motion.div>
           </motion.div>
         </div>
